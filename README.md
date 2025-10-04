@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+- ❤️ I come from HUST,China,and I love my country
+- 🎮 A creative gameplayer that loves Souls-like
+- 📚 Wanted to learn more about coding and webs-making
 <!--
 **QuasarSceptr/QuasarSceptr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
